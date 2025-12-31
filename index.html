@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="hero4earth - Product Manager 포트폴리오 사이트"
+  />
+  <meta name="theme-color" content="#6366f1" />
+  <title>hero4earth - Product Manager Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome (아이콘) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+
+  <!-- Google Fonts (Inter) -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Pretendard (한글 폰트) -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <style>
+    * {
+      font-family: "Inter", "Pretendard", system-ui, -apple-system, sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+  <!-- Navigation Bar -->
+  <nav
+    id="navbar"
+    class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white border-b border-gray-100"
+  >
+    <div
+      class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center"
+    >
+      <!-- Logo -->
+      <div class="text-3xl font-bold text-indigo-600">hero4earth</div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex gap-12 justify-center flex-1">
+        <a
+          href="#about"
+          class="nav-link text-gray-700 hover:text-indigo-600 font-medium transition-colors"
+          >About</a
+        >
+        <a
+          href="#skills"
+          class="nav-link text-gray-700 hover:text-indigo-600 font-medium transition-colors"
+          >Skills</a
+        >
+        <a
+          href="#projects"
+          class="nav-link text-gray-700 hover:text-indigo-600 font-medium transition-colors"
+          >Projects</a
+        >
+        <a
+          href="#contact"
+          class="nav-link text-gray-700 hover:text-indigo-600 font-medium transition-colors"
+          >Contact</a
+        >
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-2xl text-gray-700">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div
+      id="mobile-menu"
+      class="hidden md:hidden bg-white border-t border-gray-100 py-4 px-6"
+    >
+      <a
+        href="#about"
+        class="block py-2 text-gray-700 hover:text-indigo-600 transition-colors"
+        >About</a
+      >
+      <a
+        href="#skills"
+        class="block py-2 text-gray-700 hover:text-indigo-600 transition-colors"
+        >Skills</a
+      >
+      <a
+        href="#projects"
+        class="block py-2 text-gray-700 hover:text-indigo-600 transition-colors"
+        >Projects</a
+      >
+      <a
+        href="#contact"
+        class="block py-2 text-gray-700 hover:text-indigo-600 transition-colors"
+        >Contact</a
+      >
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="min-h-screen flex items-center pt-20 pb-20 px-6">
+    <div class="max-w-7xl mx-auto w-full">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <!-- Left Content -->
+        <div class="animate-fade-in">
+          <p class="text-gray-600 text-lg mb-4">Hey, I'm hero4earth 👋</p>
+          <h1 class="text-5xl md:text-6xl font-bold mb-4">
+            <span class="text-gray-900">Product</span>
+            <br />
+            <span class="text-indigo-600">Manager</span>
+          </h1>
+          <p class="text-gray-600 text-lg mb-8 leading-relaxed max-w-lg">
+            AI를 자유롭게 다루고 비즈니스 임팩트를 만드는 PM입니다. 데이터 기반의 의사결정으로 뛰어난 제품을 만들어갑니다.
+          </p>
+          <div class="flex gap-4 flex-wrap">
+            <a
+              href="#projects"
+              class="px-6 py-3 rounded-lg font-semibold bg-gray-900 text-white hover:bg-gray-800 transition-all transform hover:scale-105"
+            >
+              View Projects
+            </a>
+            <a
+              href="#contact"
+              class="px-6 py-3 rounded-lg font-semibold border-2 border-gray-900 text-gray-900 hover:bg-gray-50 transition-all"
+            >
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Profile Image -->
+        <div class="flex justify-center">
+          <div
+            class="w-72 h-72 rounded-full border-4 border-indigo-200 overflow-hidden shadow-xl"
+          >
+            <img
+              src="https://picsum.photos/400/400?random=1"
+              alt="hero4earth profile"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6 bg-gray-50">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-4xl md:text-5xl font-bold mb-12 text-gray-900">
+        About Me
+      </h2>
+      <div class="bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-gray-100">
+        <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+          저는 사용자 중심의 제품을 만드는 데 열정을 가진 Product Manager입니다. AI와 데이터 분석을 활용하여 비즈니스 임팩트를 극대화하는 것에 집중하고 있습니다.
+        </p>
+        <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+          Figma, Jira, Python, SQL 등의 도구와 기술을 능숙하게 다루며, 팀과 협업하여 복잡한 문제를 해결하는 것을 좋아합니다. 데이터 기반의 의사결정과 사용자 리서치를 통해 최적의 제품 전략을 수립합니다.
+        </p>
+        <p class="text-lg text-gray-700 leading-relaxed">
+          번개장터에서 번개 페이 결제 시스템을 담당하며 안전하고 신뢰할 수 있는 거래 환경을 만들기 위해 노력하고 있습니다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-4xl md:text-5xl font-bold mb-12 text-gray-900">
+        Skills & Tools
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Skill Card 1 -->
+        <div
+          class="skill-card bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-lg hover:border-indigo-200 transition-all"
+        >
+          <div class="text-4xl mb-4">
+            <i class="fas fa-chart-bar text-indigo-600"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-2 text-gray-900">Data Analytics</h3>
+          <p class="text-gray-600">
+            데이터를 인사이트로 전환하여 전략적 의사결정을 지원합니다
+          </p>
+        </div>
+
+        <!-- Skill Card 2 -->
+        <div
+          class="skill-card bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-lg hover:border-indigo-200 transition-all"
+        >
+          <div class="text-4xl mb-4">
+            <i class="fas fa-python text-indigo-600"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-2 text-gray-900">Python</h3>
+          <p class="text-gray-600">
+            워크플로우 자동화 및 데이터 분석을 위한 필수 도구
+          </p>
+        </div>
+
+        <!-- Skill Card 3 -->
+        <div
+          class="skill-card bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-lg hover:border-indigo-200 transition-all"
+        >
+          <div class="text-4xl mb-4">
+            <i class="fas fa-tasks text-indigo-600"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-2 text-gray-900">Jira</h3>
+          <p class="text-gray-600">애자일 프로젝트 관리 및 팀 협업 효율화</p>
+        </div>
+
+        <!-- Skill Card 4 -->
+        <div
+          class="skill-card bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-lg hover:border-indigo-200 transition-all"
+        >
+          <div class="text-4xl mb-4">
+            <i class="fas fa-palette text-indigo-600"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-2 text-gray-900">Figma</h3>
+          <p class="text-gray-600">
+            사용자 중심의 제품 디자인 및 프로토타이핑
+          </p>
+        </div>
+
+        <!-- Skill Card 5 -->
+        <div
+          class="skill-card bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-lg hover:border-indigo-200 transition-all"
+        >
+          <div class="text-4xl mb-4">
+            <i class="fas fa-database text-indigo-600"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-2 text-gray-900">SQL</h3>
+          <p class="text-gray-600">
+            효과적인 데이터베이스 관리 및 쿼리 최적화
+          </p>
+        </div>
+
+        <!-- Skill Card 6 (Bonus) -->
+        <div
+          class="skill-card bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-lg hover:border-indigo-200 transition-all"
+        >
+          <div class="text-4xl mb-4">
+            <i class="fas fa-brain text-indigo-600"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-2 text-gray-900">AI & ML</h3>
+          <p class="text-gray-600">AI 기술을 활용한 혁신적 제품 개발</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 px-6 bg-gray-50">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-4xl md:text-5xl font-bold mb-12 text-gray-900">
+        Featured Projects
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Project Card 1 -->
+        <div
+          class="project-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl hover:border-indigo-200 transition-all"
+        >
+          <div class="h-40 bg-gradient-to-br from-green-400 to-teal-500"></div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2 text-gray-900">
+              번개장터 번개 페이
+            </h3>
+            <p class="text-gray-600 mb-4 text-sm">Product Manager</p>
+            <p class="text-gray-700 mb-4">
+              앱 에스크로인 번개 페이 결제 프로젝트를 담당하여 안전한 거래 환경을 구축했습니다.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 text-sm bg-green-50 text-green-700 rounded-full border border-green-200"
+                >Payment</span
+              >
+              <span
+                class="px-3 py-1 text-sm bg-green-50 text-green-700 rounded-full border border-green-200"
+                >Escrow</span
+              >
+              <span
+                class="px-3 py-1 text-sm bg-green-50 text-green-700 rounded-full border border-green-200"
+                >Data</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div
+          class="project-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl hover:border-indigo-200 transition-all"
+        >
+          <div class="h-40 bg-gradient-to-br from-blue-400 to-indigo-600"></div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2 text-gray-900">
+              AI 기반 UX 최적화
+            </h3>
+            <p class="text-gray-600 mb-4 text-sm">Product Manager</p>
+            <p class="text-gray-700 mb-4">
+              AI를 활용한 개인화 추천 시스템으로 전환율을 크게 개선했습니다.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 text-sm bg-blue-50 text-blue-700 rounded-full border border-blue-200"
+                >Python</span
+              >
+              <span
+                class="px-3 py-1 text-sm bg-blue-50 text-blue-700 rounded-full border border-blue-200"
+                >ML</span
+              >
+              <span
+                class="px-3 py-1 text-sm bg-blue-50 text-blue-700 rounded-full border border-blue-200"
+                >Analytics</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div
+          class="project-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl hover:border-indigo-200 transition-all"
+        >
+          <div class="h-40 bg-gradient-to-br from-purple-400 to-indigo-600"></div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2 text-gray-900">
+              데이터 기반 전략
+            </h3>
+            <p class="text-gray-600 mb-4 text-sm">Product Manager</p>
+            <p class="text-gray-700 mb-4">
+              데이터 분석을 통한 제품 로드맵 수립으로 ROI를 극대화했습니다.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 text-sm bg-purple-50 text-purple-700 rounded-full border border-purple-200"
+                >SQL</span
+              >
+              <span
+                class="px-3 py-1 text-sm bg-purple-50 text-purple-700 rounded-full border border-purple-200"
+                >Analytics</span
+              >
+              <span
+                class="px-3 py-1 text-sm bg-purple-50 text-purple-700 rounded-full border border-purple-200"
+                >Strategy</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-2xl mx-auto">
+        <h2 class="text-4xl md:text-5xl font-bold mb-6 text-gray-900 text-center">
+          Let's Connect
+        </h2>
+        <p class="text-center text-gray-600 mb-12 text-lg">
+          제품 관리 기회, AI 프로젝트, 협업 아이디어에 대해<br />언제든 이야기
+          나누고 싶습니다.
+        </p>
+
+        <div class="bg-gray-50 p-8 md:p-12 rounded-2xl border border-gray-100 mb-8">
+        <div class="text-center">
+          <i
+            class="fas fa-envelope text-4xl text-indigo-600 mb-4 inline-block"
+          ></i>
+          <p class="text-xl font-semibold text-gray-900">Email</p>
+          <a
+            href="mailto:eddy.sangwon@gmail.com"
+            class="text-indigo-600 hover:text-indigo-700 transition-colors text-lg font-medium"
+          >
+            eddy.sangwon@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="bg-gray-50 p-8 md:p-12 rounded-2xl border border-gray-100">
+        <form id="contact-form">
+          <div class="mb-8">
+            <label for="name" class="block text-lg font-semibold mb-3 text-gray-900"
+              >이름</label
+            >
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              class="w-full px-4 py-3 bg-white rounded-lg border border-gray-300 text-gray-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 focus:outline-none transition-all"
+              placeholder="이름을 입력하세요"
+            />
+          </div>
+          <div class="mb-8">
+            <label for="email" class="block text-lg font-semibold mb-3 text-gray-900"
+              >이메일</label
+            >
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              class="w-full px-4 py-3 bg-white rounded-lg border border-gray-300 text-gray-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 focus:outline-none transition-all"
+              placeholder="이메일을 입력하세요"
+            />
+          </div>
+          <div class="mb-8">
+            <label for="message" class="block text-lg font-semibold mb-3 text-gray-900"
+              >메시지</label
+            >
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              required
+              class="w-full px-4 py-3 bg-white rounded-lg border border-gray-300 text-gray-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 focus:outline-none transition-all resize-none"
+              placeholder="메시지를 입력하세요"
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="w-full px-8 py-4 rounded-lg font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition-all transform hover:scale-105 shadow-sm"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-100 py-8 px-6 text-center text-gray-600 border-t border-gray-200">
+    <p>&copy; 2025 hero4earth. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
