@@ -4,7 +4,7 @@ const navbar = document.getElementById('navbar');
 const mobileMenuBtn = document.getElementById('menu-btn');
 const mobileMenu = document.getElementById('mobile-menu');
 const navLinks = document.querySelectorAll('.nav-link');
-const bioElement = document.getElementById('bio');
+const bioElement = document.querySelector('#hero p'); // Hero 섹션의 bio 텍스트
 const contactForm = document.getElementById('contact-form');
 
 // ==================== Navigation Bar Scroll Effect ==================== //
